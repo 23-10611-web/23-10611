@@ -42,3 +42,36 @@ body {
     max-width: 760px;
 }
 
+/* 카드 공통 스타일 */
+.profile-card,
+.section-card {
+    background-color: antiquewhite;
+    border-radius: 16px;
+    padding: 24px 24px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    border: 1px solid #e5e7eb;
+} 
+
+/* 프로필 카드 레이아웃 */
+.profile-card {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+/* 아바타 원형 */
+.avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:#e5e7eb;
+    font-size: 32px;
+    font-weight: 600;
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
+}
